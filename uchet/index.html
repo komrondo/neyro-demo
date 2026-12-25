@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NEYRO Учёт · демо</title>
 <style>
-:root{--ac:#6D28D9;--ac2:#8B5CF6;--acd:#4C1D95;--acl:#EDE9FE;--acl2:#F6F3FF;--bg:#F4F2F9;--tx:#1E1A2E;--mu:#6B6880;--ln:#E2DEEC;--ln2:#EFECF5;--ok:#15803D;--warn:#B45309;--bad:#B91C1C;--sel:#DCD3FD;--hd:#F3F0FA}
+:root{--ac:#6D28D9;--ac2:#8B5CF6;--acd:#4C1D95;--acl:#EDE9FE;--acl2:#F6F3FF;--bg:#F4F2F9;--tx:#1E1A2E;--mu:#6B6880;--ln:#E2DEEC;--ln2:#EFECF5;--ok:#15803D;--warn:#B45309;--bad:#C2410C;--sel:#DCD3FD;--hd:#F3F0FA}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;font:13px/1.4 Inter,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--tx);background:var(--bg)}
 button{font:inherit;cursor:pointer}input,select,textarea{font:inherit;color:inherit}a{color:var(--ac)}
@@ -115,6 +115,42 @@ td .inp{width:100%;border-color:transparent;background:transparent;padding:3px 6
 .dirty{color:var(--warn);font-weight:700}
 .login{max-width:380px;margin:12vh auto;padding:28px;border:1px solid var(--ln);border-radius:16px;background:#fff;box-shadow:0 20px 60px rgba(60,30,120,.12)}
 .kbd{display:inline-block;border:1px solid var(--ln);border-bottom-width:2px;border-radius:4px;padding:0 5px;font-size:11px;color:var(--mu);background:#fff}
+
+/* ===== тема «шиша» (мисли KOLORA / цехи ранг) ===== */
+body.dark{--bg:#04161D;--tx:#E8F6FA;--mu:#8FB3BF;--ln:rgba(95,212,240,.16);--ln2:rgba(95,212,240,.07);--hd:rgba(8,40,54,.96);--acl:rgba(140,158,255,.18);--acl2:rgba(95,212,240,.07);--sel:rgba(140,158,255,.30);--ac:#8C9EFF;--ac2:#5FD4F0;--acd:#C7D2FE;--ok:#34E0C3;--warn:#F5C97A;--bad:#FDBA74;--glass:rgba(10,44,58,.55);--glass2:rgba(8,34,46,.75)}
+body.dark{background:radial-gradient(1200px 700px at 12% -10%,rgba(95,212,240,.14),transparent 60%),radial-gradient(900px 600px at 100% 110%,rgba(140,158,255,.16),transparent 60%),linear-gradient(180deg,#05202A,#03121A) fixed;color:var(--tx)}
+body.dark #app{background:linear-gradient(rgba(95,212,240,.035) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(95,212,240,.035) 1px,transparent 1px) 0 0/32px 32px}
+body.dark .top{background:linear-gradient(90deg,rgba(6,38,51,.92),rgba(30,27,75,.88));border-bottom:1px solid var(--ln);backdrop-filter:blur(14px)}
+body.dark .logo i{background:linear-gradient(135deg,#5FD4F0,#8C9EFF);color:#04161D}
+body.dark .tbtn{background:rgba(95,212,240,.10)}body.dark .tbtn:hover{background:rgba(95,212,240,.2)}body.dark .tbtn.on{background:linear-gradient(135deg,#5FD4F0,#8C9EFF);color:#04161D}
+body.dark .tbtn.ai{background:linear-gradient(90deg,#5FD4F0,#8C9EFF);color:#04161D}
+body.dark .gs{background-color:rgba(95,212,240,.10)}
+body.dark .side,body.dark .status{background:var(--glass2);border-color:var(--ln);backdrop-filter:blur(14px)}
+body.dark .side a{color:var(--tx)}body.dark .side a.on{background:linear-gradient(90deg,rgba(140,158,255,.22),transparent);border-left-color:#5FD4F0;color:#fff}
+body.dark .side a .ic,body.dark .side a.on .ic{background:rgba(95,212,240,.10)}
+body.dark .tabs{background:transparent}body.dark .tab{background:rgba(8,34,46,.6);border-color:var(--ln);color:var(--mu)}body.dark .tab.on{background:var(--glass2);color:#fff}
+body.dark .pane{background:transparent}
+body.dark .btn,body.dark .inp,body.dark .seg button,body.dark .chip,body.dark .dd,body.dark table.grid,body.dark .mbox,body.dark .login,body.dark .ctop,body.dark .ctree .tbar{background:var(--glass2);color:var(--tx);border-color:var(--ln)}
+body.dark .btn:hover{background:rgba(95,212,240,.12);border-color:#5FD4F0}
+body.dark .btn.pri{background:linear-gradient(135deg,#5FD4F0,#8C9EFF);border:0;color:#04161D}body.dark .btn.pri:hover{filter:brightness(1.08)}
+body.dark .btn.gr{color:var(--ok);border-color:rgba(52,224,195,.35)}body.dark .btn.ai{background:linear-gradient(90deg,rgba(95,212,240,.18),rgba(140,158,255,.22));color:#E0E7FF;border-color:rgba(140,158,255,.4)}
+body.dark .inp[readonly]{background:rgba(4,22,29,.6)}
+body.dark .card,body.dark .fpc,body.dark .grp,body.dark .rule,body.dark .wrap{background:var(--glass);border-color:var(--ln);backdrop-filter:blur(10px)}
+body.dark .card{box-shadow:inset 0 1px 0 rgba(255,255,255,.04),0 10px 30px rgba(0,0,0,.25)}
+body.dark .card.ac .v{color:#5FD4F0}body.dark .card.gd .v{color:#34E0C3}body.dark .card.wr .v{color:#F5C97A}
+body.dark table.grid{background:transparent}body.dark table.grid th{background:var(--hd);color:#BFE3EE}body.dark table.grid tfoot td{background:var(--hd)}
+body.dark table.grid tr.r:hover td{background:rgba(95,212,240,.06)}
+body.dark .note{background:rgba(95,212,240,.06);border-color:var(--ln)}body.dark .aib{background:linear-gradient(90deg,rgba(95,212,240,.10),rgba(140,158,255,.14));border-color:rgba(140,158,255,.35);color:#E0E7FF}
+body.dark .err{background:rgba(253,186,116,.08);border-color:rgba(253,186,116,.35)}body.dark .okm{background:rgba(52,224,195,.08);border-color:rgba(52,224,195,.35)}
+body.dark .grp>legend,body.dark .fpc h3{color:#5FD4F0}body.dark h2{color:#8FB3BF}
+body.dark .ctree{background:rgba(6,30,40,.6)}body.dark .tn.l1{color:#BFE3EE}body.dark .cwin table.grid td .inp{background:rgba(4,22,29,.6)}
+body.dark .itabs button.on{color:#5FD4F0;border-bottom-color:#5FD4F0}
+body.dark .mhd{background:linear-gradient(90deg,rgba(6,38,51,1),rgba(49,46,129,1))}body.dark .mbd textarea{background:rgba(4,22,29,.7);color:var(--tx);border-color:var(--ln)}
+body.dark .ex span{border-color:rgba(140,158,255,.45);color:#C7D2FE}
+body.dark .kbd{background:rgba(8,34,46,.8);color:var(--mu);border-color:var(--ln)}
+body.dark .pst.n{background:#3B5560}body.dark ::-webkit-scrollbar{width:10px;height:10px}body.dark ::-webkit-scrollbar-thumb{background:rgba(95,212,240,.18);border-radius:8px}
+body.dark input[type=date],body.dark input[type=datetime-local]{color-scheme:dark}body.dark select.inp option{background:#062633}
+body.dark .toast{background:linear-gradient(135deg,#0B3442,#1E1B4B);border:1px solid var(--ln)}
 @media print{body *{visibility:hidden}#print,#print *{visibility:visible}#print{position:absolute;left:0;top:0;width:100%}}
 #print{display:none}
 @media(max-width:820px){.body{grid-template-columns:1fr}.side{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--ln);padding:0}.side a{border-left:0;border-bottom:3px solid transparent;white-space:nowrap}.side a.on{border-bottom-color:var(--ac)}.side .sep,.side .grow{display:none}.gs,.co{display:none}.fld{grid-template-columns:1fr}.cfg{grid-template-columns:1fr}.ctree{max-height:34vh}#app{grid-template-rows:46px 1fr}.status{display:none}}
@@ -160,6 +196,7 @@ const fmt=(v,d=2)=>{v=Number(v)||0;return Math.abs(v)>=1000?v.toLocaleString('ru
 const pad=n=>String(n).padStart(2,'0'),dstr=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const dtl=v=>{v=String(v||today());if(v.length<=10){const n=new Date();v=v.slice(0,10)+'T'+pad(n.getHours())+':'+pad(n.getMinutes())}return v.replace(' ','T').slice(0,16)};
 const today=()=>dstr(new Date()),daysAgo=n=>{const d=new Date();d.setDate(d.getDate()-n);return dstr(d)},monthStart=()=>today().slice(0,8)+'01';
+(()=>{let th='dark';try{th=localStorage.getItem('u_theme')||'dark'}catch(e){}if(th==='dark')document.body.classList.add('dark')})();
 let LANG=(()=>{try{return localStorage.getItem('u_lang')||'tg'}catch(e){return 'tg'}})();
 const T=(tg,ru)=>LANG==='ru'&&ru?ru:tg,tt=o=>o?(LANG==='ru'&&o.title_ru?o.title_ru:o.title):'';
 async function api(path,body){const o=body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)};
@@ -196,7 +233,7 @@ function render(){const app=$('#app');
   app.innerHTML=`<div class="top"><div class="logo"><i>N</i>${esc(c.name||'NEYRO Учёт')}</div><span class="co">${esc(org)}</span><div class="sp"></div>
    <button class="tbtn ai" id="bai" title="Ctrl+J">✨ ${T('Ба ИИ нависед','Написать ИИ')}</button><input class="gs" id="gs" placeholder="${T('Ҷустуҷӯ (Ctrl+K)','Поиск (Ctrl+K)')}">
    ${S.isDir?`<button class="tbtn${ct&&ct.kind==='cfg'?' on':''}" id="bcfg">⚙ ${L('cfg')}</button>`:''}
-   <button class="tbtn" id="blang">${LANG==='ru'?'ТҶ':'RU'}</button><a class="tbtn" href="/">🤖 CRM</a><span class="usr"><b>${esc((S.user||'?').slice(0,1))}</b>${esc(S.user||'')}</span></div>
+   <button class="tbtn" id="bth" title="Тема">${document.body.classList.contains('dark')?'☀':'🌙'}</button><button class="tbtn" id="blang">${LANG==='ru'?'ТҶ':'RU'}</button><a class="tbtn" href="/">🤖 CRM</a><span class="usr"><b>${esc((S.user||'?').slice(0,1))}</b>${esc(S.user||'')}</span></div>
    <div class="body"><nav class="side"><a data-home="1" class="${ct&&ct.kind==='home'?'on':''}"><span class="ic">📊</span>${L('home')}</a><div class="sep"></div>
     ${(c.sections||[]).map(s=>`<a data-sec="${s.id}" class="${S.sec===s.id?'on':''}"><span class="ic">${s.icon||'•'}</span>${esc(tt(s))}</a>`).join('')}
     <div class="grow"></div>${S.isDir?`<div class="sep"></div><a data-set="1" class="${ct&&ct.kind==='settings'?'on':''}"><span class="ic">⚙</span>${L('settings')}</a>`:''}</nav>
@@ -206,6 +243,7 @@ function render(){const app=$('#app');
   $('.side a[data-home]').onclick=()=>openTab('home',{},L('home'));if($('.side a[data-set]'))$('.side a[data-set]').onclick=()=>openTab('settings',{},L('settings'));
   $$('.tab').forEach(t=>t.onclick=e=>{if(e.target.dataset.close){closeTab(+e.target.dataset.close);e.stopPropagation()}else{S.cur=+t.dataset.tab;const x=curTab();S.sec=x.kind==='section'?x.args.id:null;render()}});
   if($('#bcfg'))$('#bcfg').onclick=()=>openTab('cfg',{},L('cfg'));$('#bai').onclick=()=>aiPanel('auto');
+  $('#bth').onclick=()=>{const d=document.body.classList.toggle('dark');try{localStorage.setItem('u_theme',d?'dark':'light')}catch(e){};render()};
   $('#blang').onclick=()=>{LANG=LANG==='ru'?'tg':'ru';try{localStorage.setItem('u_lang',LANG)}catch(e){};S.tabs.forEach(t=>t.title=retitle(t));render()};
   $('#gs').onkeydown=e=>{if(e.key==='Enter'&&e.target.value.trim())openTab('search',{q:e.target.value.trim()},'🔎 '+e.target.value.trim())};
   if(!ct){$('#pane').innerHTML='';return}({home:vHome,section:vSection,list:vList,obj:vObj,report:vReport,cfg:vCfg,search:vSearch,settings:vSettings}[ct.kind])($('#pane'),ct)}
